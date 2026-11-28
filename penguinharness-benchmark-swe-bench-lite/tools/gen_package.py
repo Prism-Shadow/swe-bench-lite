@@ -176,7 +176,9 @@ def render_statement(benchmark_id: str, spec: dict[str, Any], task: dict[str, An
 
 ## How this case is run
 
-Use Harbor 0.23.0. Check out the [data and preparation instructions]({data_repo_url}/blob/{data_commit}/README.md) at `{data_commit}`. Set `ADAPTER_DIR` to the absolute path of `agents/` in a separate checkout of the [shared Penguin adapter](https://github.com/Prism-Shadow/penguin-harness-benchmark/tree/496175abb179dd094fe59e7e12e0e11699a523e2/agents) at `496175abb179dd094fe59e7e12e0e11699a523e2`. From the data checkout root:
+Use Harbor 0.23.0 and the [shared run instructions](https://github.com/Prism-Shadow/penguin-harness-benchmark/blob/main/README.md#running-a-task-for-agents). Set `ADAPTER_DIR` to the absolute path of the [shared Penguin adapter](https://github.com/Prism-Shadow/penguin-harness-benchmark/tree/main/agents) selected for this evaluation.
+
+Prepare the instance and run the command below from the root of the [data repository]({data_repo_url}/tree/{data_commit}) at commit `{data_commit}`.
 
 ```bash
 uv run prepare.py {benchmark_id} {instance}
