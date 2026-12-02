@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Verify committed SWE-bench task inputs against their manifest.
 
-    python3 -I penguinharness-benchmark-swe-bench-lite/tools/verify_pins.py [--manifest PATH] [--task-repo PATH]
+    python3 -I swe-bench-lite/tools/verify_pins.py [--manifest PATH] [--task-repo PATH]
 
 Defaults to Lite. --task-repo additionally checks all original input files under
 <path>/tasks/<instance_id>/. This checks file content, not a Git or dataset revision.

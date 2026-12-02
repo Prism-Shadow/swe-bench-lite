@@ -14,7 +14,7 @@ sys.path.insert(0, str(TOOLS))
 
 import gen_package as pkg  # noqa: E402
 
-BENCHMARK = "penguinharness-benchmark-swe-bench-lite-subset"
+BENCHMARK = "swe-bench-lite-subset"
 COMMIT = "b" * 40
 INSTANCES = ["sympy__sympy-20590", "pallets__flask-4045"]
 DIGEST = "sha256:" + "c" * 64

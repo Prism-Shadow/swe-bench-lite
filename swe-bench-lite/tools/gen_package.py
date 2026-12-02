@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Render an RFC-0001 package for the frozen SWE-bench subset (task data stays in its own repository).
 
-    python3 -I penguinharness-benchmark-swe-bench-lite/tools/gen_package.py \
-        --spec penguinharness-benchmark-swe-bench-lite/tools/package-spec.example.json \
+    python3 -I swe-bench-lite/tools/gen_package.py \
+        --spec swe-bench-lite/tools/package-spec.example.json \
         --data-commit <40-hex commit holding <id>/tasks/> \
-        --out .vendor-cache/swebench-p1-20261112/package-preview/penguinharness-benchmark-swe-bench-lite
+        --out .vendor-cache/swebench-p1-20261112/package-preview/swe-bench-lite
 
 The package contains only the lightweight display material RFC-0001 requires:
 `benchmark_config.toml`, and per case `task_config.toml`, `statement/README.md`,
@@ -28,7 +28,7 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_MANIFEST = ROOT / "penguinharness-benchmark-swe-bench-lite/manifest.json"
+DEFAULT_MANIFEST = ROOT / "swe-bench-lite/manifest.json"
 DEFAULT_REPO_URL = "https://github.com/Prism-Shadow/swe-bench-lite"
 ID_RE = re.compile(r"[A-Za-z0-9-]+")
 VERSION_RE = re.compile(r"\d+\.\d+\.\d+")

@@ -1,7 +1,7 @@
 # `gen_tasks.py`：把固定的 SWE-bench 实例渲染成 Harbor 任务
 
 ```bash
-python3 -I penguinharness-benchmark-swe-bench-lite/tools/gen_tasks.py \
+python3 -I swe-bench-lite/tools/gen_tasks.py \
   --task sympy__sympy-20590 \
   --task-repo .vendor-cache/swebench-p1-20261112 \
   --instance-json .vendor-cache/swebench-p1-20261112/instance-sympy__sympy-20590.json \
@@ -13,7 +13,7 @@ python3 -I penguinharness-benchmark-swe-bench-lite/tools/gen_tasks.py \
 - `--solve-timeout-sec`（默认 1800）：解题预算。Harbor 的 agent 硬上限自动写为 `solve + 90 + 120` 秒，避免与 RFC budget 的 1800 秒不一致。
 - `--replace`：目标题录已存在时必须显式给出；生成先写临时目录再原子替换，失败不会留下半套任务。
 - `--out` 是输出根目录；生成结果是 `<out>/<instance_id>/`。预览请放在被 Git 忽略的目录；写入 `packages/` 会被拒绝。
-- 默认 manifest 是 `penguinharness-benchmark-swe-bench-lite/manifest.json`。
+- 默认 manifest 是 `swe-bench-lite/manifest.json`。
 
 ## 它做什么
 
@@ -107,7 +107,7 @@ tests/
 ## 测试
 
 ```bash
-python3 -I -B -m unittest discover -s penguinharness-benchmark-swe-bench-lite/tools/tests -v
+python3 -I -B -m unittest discover -s swe-bench-lite/tools/tests -v
 ```
 
 `-B` 防止在源码树里留下 `__pycache__`。

@@ -1,10 +1,10 @@
 # `gen_package.py`：生成 RFC-0001 展示包
 
 ```bash
-python3 -I penguinharness-benchmark-swe-bench-lite/tools/gen_package.py \
+python3 -I swe-bench-lite/tools/gen_package.py \
   --spec <spec.json> \
   --data-commit <40-hex commit that contains <id>/tasks/> \
-  --out packages/penguinharness-benchmark-swe-bench-lite
+  --out packages/swe-bench-lite
 ```
 
 - 输入：冻结的 `manifest.json`、一个显式 spec、以及 `<benchmark-id>/` 下的 Harbor 任务。
@@ -49,5 +49,5 @@ RFC 使用秒/GB；Harbor `task.toml` 使用 `memory_mb`/`storage_mb`。`task_co
 ## 测试
 
 ```bash
-python3 -I -B -m unittest discover -s penguinharness-benchmark-swe-bench-lite/tools/tests -v
+python3 -I -B -m unittest discover -s swe-bench-lite/tools/tests -v
 ```

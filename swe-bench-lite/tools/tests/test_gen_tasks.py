@@ -1,6 +1,6 @@
-"""Offline tests for penguinharness-benchmark-swe-bench-lite/tools/gen_tasks.py.
+"""Offline tests for swe-bench-lite/tools/gen_tasks.py.
 
-    python3 -I -m unittest discover -s penguinharness-benchmark-swe-bench-lite/tools/tests -v
+    python3 -I -m unittest discover -s swe-bench-lite/tools/tests -v
 
 Fixtures are synthetic: no network, Docker, dataset download or model call.
 """
@@ -81,7 +81,7 @@ def make_fixture(root: Path, files: dict[str, bytes] | None = None) -> tuple[Pat
         (task_dir / name).write_bytes(data)
     manifest = {
         "schema_version": "1.0",
-        "benchmark_id": "penguinharness-benchmark-swe-bench-lite-subset",
+        "benchmark_id": "swe-bench-lite-subset",
         "tasks": [{
             "instance_id": INSTANCE,
             "repo": "sympy/sympy",
